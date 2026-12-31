@@ -1,0 +1,61 @@
+{
+  "name": "@duladev/baileys",
+  "version": "1.0.0",
+  "description": "WhatsApp Web API Library - Modified and Maintained by Dula Dev",
+  "main": "src/index.js",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js",
+    "./voip": "./src/voip/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src/**/*",
+    "WAProto/**/*",
+    "engine-requirements.js"
+  ],
+  "scripts": {
+    "preinstall": "node ./engine-requirements.js",
+    "benchmark": "node scripts/benchmark.js",
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "dula-dev",
+    "duladev",
+    "dula-exe",
+    "whatsapp-bot-sri-lanka",
+    "sinhala-whatsapp-bot",
+    "whatsapp-md",
+    "multi-device",
+    "wa-bot",
+    "wa-api",
+    "whatsapp-automation",
+    "whatsapp-library",
+    "baileys-md",
+    "baileys-latest",
+    "baileys-modified",
+    "whatsapp-web-api",
+    "whatsapp-chatbot",
+    "whatsapp-group-bot",
+    "whatsapp-sticker-bot",
+    "whatsapp-downloader-bot",
+    "nodejs-whatsapp",
+    "javascript-whatsapp",
+    "bot-whatsapp",
+    "md-bot",
+    "wa-multi-device"
+  ],
+  "author": "Dula Dev",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/duladev/baileys.git"
+  },
+  "bugs": {
+    "url": "https://github.com/duladev/baileys/issues"
+  },
+  "homepage": "https://github.com/duladev/baileys#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
