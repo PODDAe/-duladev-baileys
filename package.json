@@ -1,6 +1,6 @@
 {
   "name": "@duladev/baileys",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "description": "WhatsApp Web API Library - Modified and Maintained by Dula Dev",
   "main": "src/index.js",
   "type": "module",
@@ -49,12 +49,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/duladev/baileys.git"
+    "url": "git+https://github.com/PODDAe/-duladev-baileys.git"
   },
   "bugs": {
-    "url": "https://github.com/duladev/baileys/issues"
+    "url": "https: //github.com/PODDAe/-duladev-baileys/issues"
   },
-  "homepage": "https://github.com/duladev/baileys#readme",
+  "homepage": "https: //github.com/PODDAe/-duladev-baileys#readme",
   "engines": {
     "node": ">=18.0.0"
   }
