@@ -1,6 +1,6 @@
 {
   "name": "@duladev/baileys",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "WhatsApp Web API Library - Modified and Maintained by Dula Dev",
   "main": "src/index.js",
   "type": "module",
