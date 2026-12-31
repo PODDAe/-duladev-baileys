@@ -52,9 +52,9 @@
     "url": "git+https://github.com/PODDAe/-duladev-baileys.git"
   },
   "bugs": {
-    "url": "https: //github.com/PODDAe/-duladev-baileys/issues"
+    "url": "https://github.com/PODDAe/-duladev-baileys/issues"
   },
-  "homepage": "https: //github.com/PODDAe/-duladev-baileys#readme",
+  "homepage": "https://github.com/PODDAe/-duladev-baileys#readme",
   "engines": {
     "node": ">=18.0.0"
   }
