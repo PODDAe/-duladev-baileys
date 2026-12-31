@@ -1,68 +1,83 @@
-# 📱 @duladev/baileys
+<div align="center">
 
-### A fast, lightweight WhatsApp Web API for Node.js.
+<img src="https://raw.githubusercontent.com/PODDAe/-duladev-baileys/refs/heads/main/asset/banner.png" alt="DulaDev Baileys banner" width="100%" />
 
-<p align="center">
-  <a href="https://npmjs.com/package/@duladev/baileys">
-    <img src="https://img.shields.io/npm/v/@duladev/baileys?style=for-the-badge&color=2563eb&label=npm" alt="npm version">
-  </a>
-  <a href="https://npmjs.com/package/@duladev/baileys">
-    <img src="https://img.shields.io/npm/dm/@duladev/baileys?style=for-the-badge&color=7c3aed&label=downloads" alt="npm downloads">
-  </a>
-  <img src="https://img.shields.io/badge/Node.js-18%2B-16a34a?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js 18+">
-  <img src="https://img.shields.io/badge/license-MIT-64748b?style=for-the-badge" alt="MIT license">
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=120&section=header&text=DulaDev%20Baileys&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Connect%20%C2%B7%20Build%20%C2%B7%20Automate&descAlignY=58&descSize=16" width="100%" />
 
-**Built for developers. Tuned for performance. Maintained by DulaDev.**
+<a href="https://npmjs.com/package/@duladev/baileys">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=25D366&center=true&vCenter=true&width=720&lines=A+fast%2C+lightweight+WhatsApp+Web+API;Zero+Dependencies+%C2%B7+Multi-Session+Ready;Buttons+%C2%B7+Carousel+%C2%B7+AI+Rich+Messages;Audio+%26+Video+Calls+%C2%B7+Sticker+Audio;Built+by+DulaDev+%F0%9F%94%A5" alt="Typing animation" />
+</a>
 
-[Installation](#-installation) · [Quick Start](#-quick-start) · [Features](#-features) · [Command Engine](#-command-engine) · [Documentation](#-documentation) · [Credits](#-credits)
+<br/>
 
----
+[![npm version](https://img.shields.io/npm/v/%40duladev%2Fbaileys?style=for-the-badge&color=25D366&label=npm)](https://www.npmjs.com/package/@duladev/baileys)
+[![npm downloads](https://img.shields.io/npm/dm/%40duladev%2Fbaileys?style=for-the-badge&color=purple)](https://www.npmjs.com/package/@duladev/baileys)
+[![GitHub](https://img.shields.io/badge/GitHub-DulaDev-181717?style=for-the-badge&logo=github)](https://github.com/PODDAe)
+[![Node](https://img.shields.io/badge/Node-%3E%3D18-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org)
+[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
-> Based on [@dnuzi/baileys](https://npmjs.com/package/@dnuzi/baileys) by DanuZz · Modified and maintained by **DulaDev**.
+<br/>
 
----
+[Installation](#-installation) · [Quick Start](#-quick-start) · [Features](#-features) · [Messages](#-messages) · [AI Rich](#-ai-rich-messages) · [Calls](#-calls) · [Credits](#-credits--acknowledgements)
 
-## ✨ Features
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=4" width="100%" />
 
-| 🆔 Identity | 🧩 Rich Messages |
-|:---|:---|
-| LID, phone number and username support. | Buttons, carousels, widgets, polls, events, payments and AI Rich messages. |
+</div>
 
-| ⚡ Performance | 🔊 Sticker Audio |
-|:---|:---|
-| Designed for multiple sessions with low CPU and memory usage. | Send stickers that play audio when tapped. |
+> [!IMPORTANT]
+> **Unofficial community project.** This package is a modified distribution built on the work of the Baileys project and its contributors. It is not affiliated with, endorsed by, or an official product of WhatsApp or Meta. Keep the original notices and attribution when redistributing.
 
-| 📦 Lightweight | 🗄️ Session Storage |
-|:---|:---|
-| Zero runtime dependencies; no native or WebRTC builds. | Multi-file, single-file, SQLite or MongoDB authentication storage. |
-
-| 📞 Calls | 🚀 Command Engine |
-|:---|:---|
-| Audio and video calls, playlists and multi-call support. | O(1) micro-command engine, multi-session and plugin ready. |
-
-<p align="center">
-  <strong>Made by <a href="https://npmjs.com/package/@duladev/baileys">@DulaDev</a></strong><br>
-  <code>v1.0.0</code> · First DulaDev release
-</p>
+> Based on [@dnuzi/baileys](https://npmjs.com/package/@dnuzi/baileys) by **DanuZz** · Modified by **DulaDev**
 
 ---
 
-## 📥 Installation
+## ✨ About
 
-### Requirements
+**`@duladev/baileys`** is a DulaDev-customized package in the Baileys ecosystem for interacting with WhatsApp Web through a Node.js application.
 
-- Node.js **18 or newer**
-- FFmpeg
-- `ffprobe` available in `PATH` (required for calls)
+This project carries forward upstream work and incorporates DulaDev's own modifications. It is intended for developers who want to build personal automation, learning projects, and messaging integrations while keeping the codebase understandable and maintainable.
 
-### Install from npm
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=npm+install+%40duladev%2Fbaileys;npm+install+%40duladev%2Fbaileys;npm+install+%40duladev%2Fbaileys" alt="Install animation" />
+
+</div>
+
+---
+
+## 🚀 Features
+
+| | |
+|---|---|
+| 🆔 **Identity** | LID, phone number and username support |
+| ⚡ **Performance** | Built for many sessions at once, low CPU and memory use |
+| 📦 **Dependencies** | Zero runtime dependencies, no native or WebRTC builds |
+| 📞 **Calls** | Audio and video calls, playlists, multi-call |
+| 🧩 **Messages** | Buttons, carousels, widgets, polls, events, payments, AI rich |
+| 🔊 **Sticker Audio** | Send stickers that play audio when tapped |
+| 🗄️ **Sessions** | Multi-file, single-file, SQLite or MongoDB auth storage |
+| 🚀 **Command Engine** | O(1) micro-command engine, multi-session and plugin ready |
+| 📊 **Console Stats** | Live uptime, CPU and RAM usage on startup |
+
+> v1.0.0 Update: **First DulaDev release. Fast, stable and ready to build something amazing!** 🔥
+
+---
+
+## 📦 Installation
+
+Requires **Node.js 18+** and **FFmpeg**. Calls also need `ffprobe` in `PATH`.
 
 ```bash
 npm install @duladev/baileys
 ```
 
-### package.json
+```bash
+yarn add @duladev/baileys
+```
+
+```bash
+pnpm add @duladev/baileys
+```
 
 ```json
 {
@@ -74,9 +89,9 @@ npm install @duladev/baileys
 
 ---
 
-## 🚀 Quick Start
+## ⚡ Quick Start
 
-A starter bot that connects using a QR code or pairing code and responds to `!ping`.
+A complete bot that links by QR or pairing code and answers `!ping`.
 
 ```javascript
 import makeWASocket, {
@@ -115,7 +130,7 @@ const start = async () => {
     if (connection === 'close') {
       const code = lastDisconnect?.error?.output?.statusCode
       if (code === DisconnectReason.loggedOut) {
-        return console.log('Logged out. Delete ./session and run again to link a new device.')
+        return console.log('Logged out. Delete ./session and run again.')
       }
       if (code === DisconnectReason.connectionReplaced) {
         return console.log('This session was opened somewhere else. Not reconnecting.')
@@ -141,39 +156,37 @@ const start = async () => {
 start()
 ```
 
-### Choose a connection method
+**How to link**
 
-| Method | What to do |
-|:---|:---|
-| **QR code** | Leave `PHONE_NUMBER` empty, then scan from **Linked devices → Link a device**. |
-| **Pairing code** | Set `PHONE_NUMBER`, choose **Link with phone number instead**, then enter the code. |
-| **Custom code** | Set `PAIR_CODE` to an 8-character code. Leave it empty to use a random code. |
+| Method | Steps |
+|---|---|
+| QR code | Leave `PHONE_NUMBER` empty, then scan from *Linked devices, Link a device* |
+| Pairing code | Set `PHONE_NUMBER`, choose *Link with phone number instead*, enter the code |
+| Custom code | Set `PAIR_CODE` to any 8 characters, empty means random |
 
-> [!IMPORTANT]
-> Your login credentials are stored in `./session`. Keep this folder private and never commit it to Git.
+> [!TIP]
+> Treat the session directory as private application data. Never upload session credentials, pairing codes, or authentication files to a public repository.
 
 ### ⚙️ Socket options
 
-| Option | Default | Description |
-|:---|:---|:---|
-| `auth` | — | **Required.** The state returned by an auth helper. |
-| `performanceMode` | `'balanced'` | `'balanced'`, `'high'`, `'low-memory'` or `'nano'`. |
-| `browser` | `Browsers.macOS('Chrome')` | Device name shown in Linked devices. |
-| `printQRInTerminal` | `false` | Print each QR code in the terminal. |
-| `syncFullHistory` | `true` | Set to `false` for lighter bots. |
-| `markOnlineOnConnect` | `true` | Set to `false` to keep notifications on your phone. |
-| `connectTimeoutMs` | `20000` | Opening handshake timeout. |
-| `keepAliveIntervalMs` | `30000` | Ping interval. |
-| `logger` | built-in | Any pino-style logger. |
+| Option | Default | What it does |
+|---|---|---|
+| `auth` | - | **Required.** The `state` from an auth helper |
+| `performanceMode` | `'balanced'` | `'balanced'`, `'high'`, `'low-memory'`, or `'nano'` |
+| `browser` | `Browsers.macOS('Chrome')` | Device name in *Linked devices* |
+| `printQRInTerminal` | `false` | Print each QR in the terminal |
+| `syncFullHistory` | `true` | Set `false` for lighter bots |
+| `markOnlineOnConnect` | `true` | Set `false` to keep notifications on your phone |
+| `connectTimeoutMs` | `20000` | Opening handshake timeout |
+| `keepAliveIntervalMs` | `30000` | Ping interval |
+| `logger` | Built-in | Any pino-style logger |
 
 ---
 
 ## 🚀 Command Engine
 
-Create a command engine with prefixes, owner checks, aliases and cooldowns.
-
 ```javascript
-import makeWASocket, { createCommandEngine } from '@duladev/baileys'
+import { createCommandEngine } from '@duladev/baileys'
 
 const engine = createCommandEngine({
   prefixes: ['.', '!', '/'],
@@ -181,7 +194,7 @@ const engine = createCommandEngine({
 })
 
 engine.commands({
-  ping: (ctx) => ctx.reply(`🏓 Pong! (${ctx.pingMs}ms)`),
+  ping: (ctx) => ctx.reply(`Pong! (${ctx.pingMs}ms)`),
   menu: {
     aliases: ['help', 'm'],
     cooldown: '3s',
@@ -196,8 +209,6 @@ engine.attach(sock, { sessionId: 'user_1' })
 ---
 
 ## 🗄️ Session Storage
-
-Choose the authentication storage approach that fits your project.
 
 ```javascript
 import {
@@ -215,46 +226,31 @@ const mongo  = await useMongoDBAuthState({ url: 'mongodb://localhost:27017' })
 
 ### 🔌 Disconnect reasons
 
-| Code | Reason | Recommended action |
-|:---|:---|:---|
-| `401` | `loggedOut` | Delete the session and link again. |
-| `440` | `connectionReplaced` | Do **not** reconnect. |
-| `515` | `restartRequired` | Normal after pairing; reconnect. |
-| `428` / `408` | `connectionClosed` / `connectionLost` | Check the network; reconnect. |
-| `500` | `badSession` | Reconnect. |
+| Code | Reason | Do this |
+|---|---|---|
+| `401` | `loggedOut` | Delete the session and link again |
+| `440` | `connectionReplaced` | Do **not** reconnect |
+| `515` | `restartRequired` | Normal after pairing, reconnect |
+| `428` / `408` | `connectionClosed` / `connectionLost` | Network drop, reconnect |
+| `500` | `badSession` | Reconnect |
 
 ---
 
 ## 💬 Messages
 
-### Send text
-
 ```javascript
 await sock.sendMessage(jid, { text: 'Hello there!' })
-```
 
-### Mentions and quoted messages
-
-```javascript
 await sock.sendMessage(jid, {
   text: 'Hi @94771234567',
   mentions: ['94771234567@s.whatsapp.net']
 }, { quoted: m })
-```
 
-### Reactions and media
-
-```javascript
 await sock.sendMessage(jid, { react: { text: '👍', key: m.key } })
-
 await sock.sendMessage(jid, { image: { url: './photo.jpg' }, caption: 'Nice view' })
 await sock.sendMessage(jid, { video: { url: './clip.mp4' }, caption: 'Clip' })
 await sock.sendMessage(jid, { audio: { url: './voice.ogg' }, ptt: true })
-await sock.sendMessage(jid, {
-  document: { url: './file.pdf' },
-  mimetype: 'application/pdf',
-  fileName: 'file.pdf'
-})
+await sock.sendMessage(jid, { document: { url: './file.pdf' }, mimetype: 'application/pdf', fileName: 'file.pdf' })
 await sock.sendMessage(jid, { sticker: { url: './sticker.webp' } })
 ```
 
@@ -271,8 +267,6 @@ await sock.poll()
 ---
 
 ## 🎛️ Interactive Messages
-
-Send native-flow actions such as replies, calls, copy actions and links.
 
 ```javascript
 await sock.sendMessage(jid, {
@@ -294,18 +288,8 @@ await sock.sendMessage(jid, {
   text: 'Check out our new arrivals:',
   footer: 'DulaDev',
   cards: [
-    {
-      image: { url: './item-a.jpg' },
-      title: 'Item A',
-      caption: 'New in stock',
-      nativeFlow: [{ text: 'View', id: 'view_a' }]
-    },
-    {
-      video: { url: './item-b.mp4' },
-      title: 'Item B',
-      caption: 'Limited edition',
-      nativeFlow: [{ text: 'View', id: 'view_b' }]
-    }
+    { image: { url: './item-a.jpg' }, title: 'Item A', caption: 'New in stock', nativeFlow: [{ text: 'View', id: 'view_a' }] },
+    { video: { url: './item-b.mp4' }, title: 'Item B', caption: 'Limited edition', nativeFlow: [{ text: 'View', id: 'view_b' }] }
   ]
 })
 ```
@@ -313,8 +297,6 @@ await sock.sendMessage(jid, {
 ---
 
 ## 🤖 AI Rich Messages
-
-Build rich messages with text, images, code, tables, sources, tips and suggestions.
 
 ```javascript
 await sock.aiRich()
@@ -337,8 +319,6 @@ await sock.aiRich()
 
 ## 🔊 Sticker Audio
 
-Send video or image stickers with audio.
-
 ```javascript
 await sock.sendStickerAudio(jid, {
   video: { url: './clip.mp4' },
@@ -359,7 +339,7 @@ await sock.sendStickerAudio(jid, {
 
 ## 📞 Calls
 
-Calls require **FFmpeg** and **ffprobe** to be available in `PATH`.
+Calls need `ffmpeg` and `ffprobe` in `PATH`.
 
 ```javascript
 import Voip from '@duladev/baileys/voip'
@@ -379,44 +359,84 @@ await voip.call('94771234567', './clip.mp4', '720p') // video call
 
 ---
 
-## 🙏 Credits
+## 🧭 Documentation
 
-This library is built on the original **[Baileys](https://github.com/WhiskeySockets/Baileys)** by **[@WhiskeySockets](https://github.com/WhiskeySockets)**.
+- [npm package page](https://www.npmjs.com/package/@duladev/baileys)
+- [DulaDev GitHub profile](https://github.com/PODDAe)
+- [Upstream Baileys repository](https://github.com/WhiskeySockets/Baileys)
 
-### 💙 Special Thanks
+> Baileys APIs can change between versions, so check compatibility before copying code written for a different major release.
 
-> Special thanks to **[@DanuZz](https://danuzz.movanest.xyz)**.
->
-> This project is a modified version based on his work on **[@dnuzi/baileys](https://npmjs.com/package/@dnuzi/baileys)**.
->
-> Thank you for the hard work, features and inspiration that made this possible. 🙏🔥
+## 🛠️ Development
 
-Thanks to the Baileys maintainers and contributors:
+```bash
+git clone https://github.com/PODDAe/-duladev-baileys.git
+cd -duladev-baileys
+npm install
+npm run
+```
 
-[purpshell](https://github.com/purpshell) · [jlucaso1](https://github.com/jlucaso1) · [adiwajshing](https://github.com/adiwajshing)
+## 🔐 Responsible Use
 
-Protocol Buffer definitions come from [`wa-proto`](https://github.com/wppconnect-team/wa-proto) by WPP Connect.
+- Use this library only with accounts and devices you are authorized to connect.
+- Follow WhatsApp's terms, applicable laws, and the rules of any service you integrate.
+- Do not use the project for spam, harassment, impersonation, or unauthorized access.
+- Protect authentication data and never share private session files.
+- Build rate limits, error handling, and user consent into applications that send messages.
 
-**Modified and maintained by DulaDev.**
+## 🤝 Contributing
+
+1. Fork the repository.
+2. Create a focused feature branch.
+3. Test your changes against the package's supported Node.js version.
+4. Submit a pull request with a clear explanation of the change.
+
+Please preserve upstream notices and all existing contributor credits.
+
+---
+
+## 💙 Credits & Acknowledgements
+
+DulaDev Baileys would not exist without the work of the original project and the wider open-source community.
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=900&color=FF69B4&center=true&vCenter=true&width=650&lines=Special+Thanks+to+DanuZz+%F0%9F%99%8F;Thank+you+WhiskeySockets+%2F+Baileys;Thank+you+WPPConnect+%2F+wa-proto" alt="Credits animation" />
+
+</div>
+
+| Project / Contributor | Acknowledgement |
+|---|---|
+| **DanuZz** | 💙 **Special thanks** for the DanuZz Baileys-based work used as a foundation for this modification. Thank you for the hard work, features and inspiration that made this possible. |
+| **WhiskeySockets / Baileys** | Upstream Baileys project and its maintainers and contributors. |
+| **WPPConnect / wa-proto** | Protocol-related ecosystem work and contributions. |
+| **adiwajshing and other contributors** | Earlier Baileys ecosystem contributions and related open-source work. |
+| **DulaDev** | Modifications, packaging, maintenance, and project presentation in this distribution. |
+
+### Original references
+
+- DanuZz GitHub: https://github.com/dnuzi
+- DanuZz website: https://danuz.top
+- DanuZz npm package: https://www.npmjs.com/package/@dnuzi/baileys
+- Upstream Baileys: https://github.com/WhiskeySockets/Baileys
+- WPPConnect: https://github.com/wppconnect-team/wa-proto
+
+> Attribution note: this project is a modification and redistribution, not a claim of original ownership over the upstream Baileys code. Please retain the applicable license files, copyright notices, and third-party credits from the source distribution.
 
 ---
 
 ## 📄 License
 
-MIT © DulaDev. See the [MIT License](https://opensource.org/licenses/MIT).
+This repository's license is provided in the [`LICENSE`](LICENSE) file. Review the licenses and notices of all upstream components and dependencies before redistributing a modified build.
 
-## 📞 Contact
+<div align="center">
 
-**[@DulaDev](https://npmjs.com/package/@duladev/baileys)**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=110&section=footer&text=DulaDev&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=65&desc=Code.%20Create.%20Conquer.&descAlignY=85&descSize=14" width="100%" />
 
----
+**Code. Create. Conquer.**
 
-<p align="center">
-  <img src="./asset/banner.png" alt="@duladev/baileys" width="60%" />
-</p>
+Made with care by **DulaDev** and the open-source community.
 
-### 🚀 DulaDev Baileys is Ready
+<sub>Not affiliated with WhatsApp or Meta.</sub>
 
-**Let's Build Something Amazing!** 🔥
-
-<sub>Code. Create. Conquer. · Powered by DulaDev</sub>
+</div>
