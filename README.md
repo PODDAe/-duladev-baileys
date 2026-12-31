@@ -412,7 +412,7 @@ MIT © DulaDev. See the [MIT License](https://opensource.org/licenses/MIT).
 ---
 
 <p align="center">
-  <img src="./assets/banner.png" alt="@duladev/baileys" width="60%" />
+  <img src="./asset/banner.png" alt="@duladev/baileys" width="60%" />
 </p>
 
 ### 🚀 DulaDev Baileys is Ready
