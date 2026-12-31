@@ -4,16 +4,16 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=120&section=header&text=DulaDev%20Baileys&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Connect%20%C2%B7%20Build%20%C2%B7%20Automate&descAlignY=58&descSize=16" width="100%" />
 
-<a href="https://npmjs.com/package/@duladev/baileys">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=25D366&center=true&vCenter=true&width=720&lines=A+fast%2C+lightweight+WhatsApp+Web+API;Zero+Dependencies+%C2%B7+Multi-Session+Ready;Buttons+%C2%B7+Carousel+%C2%B7+AI+Rich+Messages;Audio+%26+Video+Calls+%C2%B7+Sticker+Audio;Built+by+DulaDev+%F0%9F%94%A5" alt="Typing animation" />
+<a href="https://www.npmjs.com/package/@duladev/baileys">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=25D366&center=true&vCenter=true&width=720&lines=A+fast%2C+lightweight+WhatsApp+Web+API;v2.0.0+Release+%C2%B7+Multi-Session+Ready;Buttons+%C2%B7+Carousel+%C2%B7+AI+Rich+Messages;Audio+%26+Video+Calls+%C2%B7+Sticker+Audio;Built+by+Dula+Dev+%F0%9F%94%A5" alt="Typing animation" />
 </a>
 
 <br/>
 
 [![npm version](https://img.shields.io/npm/v/%40duladev%2Fbaileys?style=for-the-badge&color=25D366&label=npm)](https://www.npmjs.com/package/@duladev/baileys)
 [![npm downloads](https://img.shields.io/npm/dm/%40duladev%2Fbaileys?style=for-the-badge&color=purple)](https://www.npmjs.com/package/@duladev/baileys)
-[![GitHub](https://img.shields.io/badge/GitHub-DulaDev-181717?style=for-the-badge&logo=github)](https://github.com/PODDAe)
-[![Node](https://img.shields.io/badge/Node-%3E%3D18-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org)
+[![GitHub](https://img.shields.io/badge/GitHub-DulaDev-181717?style=for-the-badge&logo=github)](https://github.com/duladev/baileys)
+[![Node](https://img.shields.io/badge/Node-%3E%3D18.0.0-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
 <br/>
@@ -27,15 +27,15 @@
 > [!IMPORTANT]
 > **Unofficial community project.** This package is a modified distribution built on the work of the Baileys project and its contributors. It is not affiliated with, endorsed by, or an official product of WhatsApp or Meta. Keep the original notices and attribution when redistributing.
 
-> Based on [@dnuzi/baileys](https://npmjs.com/package/@dnuzi/baileys) by **DanuZz** · Modified by **DulaDev**
+> Based on [@dnuzi/baileys](https://www.npmjs.com/package/@dnuzi/baileys) by **DanuZz** · Modified and Maintained by **Dula Dev**
 
 ---
 
 ## ✨ About
 
-**`@duladev/baileys`** is a DulaDev-customized package in the Baileys ecosystem for interacting with WhatsApp Web through a Node.js application.
+**`@duladev/baileys`** is a DulaDev-customized WhatsApp Web API Library in the Baileys ecosystem for interacting with WhatsApp Web through a Node.js application.
 
-This project carries forward upstream work and incorporates DulaDev's own modifications. It is intended for developers who want to build personal automation, learning projects, and messaging integrations while keeping the codebase understandable and maintainable.
+This project carries forward upstream work and incorporates Dula Dev's own modifications. It is intended for developers who want to build personal automation, learning projects, and messaging integrations while keeping the codebase understandable and maintainable.
 
 <div align="center">
 
@@ -52,20 +52,20 @@ This project carries forward upstream work and incorporates DulaDev's own modifi
 | 🆔 **Identity** | LID, phone number and username support |
 | ⚡ **Performance** | Built for many sessions at once, low CPU and memory use |
 | 📦 **Dependencies** | Zero runtime dependencies, no native or WebRTC builds |
-| 📞 **Calls** | Audio and video calls, playlists, multi-call |
+| 📞 **Calls** | Audio and video calls, playlists, multi-call (`@duladev/baileys/voip`) |
 | 🧩 **Messages** | Buttons, carousels, widgets, polls, events, payments, AI rich |
 | 🔊 **Sticker Audio** | Send stickers that play audio when tapped |
 | 🗄️ **Sessions** | Multi-file, single-file, SQLite or MongoDB auth storage |
 | 🚀 **Command Engine** | O(1) micro-command engine, multi-session and plugin ready |
 | 📊 **Console Stats** | Live uptime, CPU and RAM usage on startup |
 
-> v1.0.0 Update: **First DulaDev release. Fast, stable and ready to build something amazing!** 🔥
+> **v2.0.0 Update:** Latest Dula Dev release. Fast, stable, and ready to build something amazing! 🔥
 
 ---
 
 ## 📦 Installation
 
-Requires **Node.js 18+** and **FFmpeg**. Calls also need `ffprobe` in `PATH`.
+Requires **Node.js >= 18.0.0** and **FFmpeg**. Calls also need `ffprobe` in `PATH`.
 
 ```bash
 npm install @duladev/baileys
@@ -82,7 +82,7 @@ pnpm add @duladev/baileys
 ```json
 {
   "dependencies": {
-    "@duladev/baileys": "v1.0.0"
+    "@duladev/baileys": "3.0.0"
   }
 }
 ```
@@ -271,12 +271,12 @@ await sock.poll()
 ```javascript
 await sock.sendMessage(jid, {
   text: 'Choose one:',
-  footer: 'DulaDev',
+  footer: 'Dula Dev',
   nativeFlow: [
     { text: '👋🏻 Yes', id: 'yes_1' },
     { text: '📞 Call', call: '94771234567' },
     { text: '📋 Copy', copy: 'PROMO123' },
-    { text: '🌐 Source', url: 'https://example.com' }
+    { text: '🌐 Source', url: 'https://github.com/duladev/baileys' }
   ]
 })
 ```
@@ -286,7 +286,7 @@ await sock.sendMessage(jid, {
 ```javascript
 await sock.sendMessage(jid, {
   text: 'Check out our new arrivals:',
-  footer: 'DulaDev',
+  footer: 'Dula Dev',
   cards: [
     { image: { url: './item-a.jpg' }, title: 'Item A', caption: 'New in stock', nativeFlow: [{ text: 'View', id: 'view_a' }] },
     { video: { url: './item-b.mp4' }, title: 'Item B', caption: 'Limited edition', nativeFlow: [{ text: 'View', id: 'view_b' }] }
@@ -301,15 +301,15 @@ await sock.sendMessage(jid, {
 ```javascript
 await sock.aiRich()
   .setTitle('Ai Rich Message')
-  .addText('[HyperLink](https://example.com)\nCitation [](https://example.com)')
-  .addImage('https://example.com/image.png')
+  .addText('[HyperLink](https://github.com/duladev/baileys)\nCitation [](https://github.com/duladev/baileys)')
+  .addImage('https://raw.githubusercontent.com/PODDAe/-duladev-baileys/refs/heads/main/asset/banner.png')
   .addCode('javascript', `console.log('Hello World')`)
   .addTable([
-    ['Name', 'DulaDev'],
+    ['Name', 'Dula Dev'],
     ['Bio', 'Im developer'],
-    ['Age', '67']
+    ['Version', '2.0.0']
   ])
-  .addSource([['https://example.com/favicon.ico', 'https://example.com', 'Source']])
+  .addSource([['https://example.com/favicon.ico', 'https://github.com/duladev/baileys', 'Source']])
   .addTip('Tip Text')
   .addSuggest(['Continue', 'Cancel'])
   .send(jid, { quoted: m })
@@ -323,14 +323,14 @@ await sock.aiRich()
 await sock.sendStickerAudio(jid, {
   video: { url: './clip.mp4' },
   packname: 'My Pack',
-  author: 'DulaDev'
+  author: 'Dula Dev'
 })
 
 await sock.sendStickerAudio(jid, {
   image: { url: './photo.jpg' },
   audio: { url: './sound.mp3' },
   packname: 'Sound Stickers',
-  author: 'DulaDev',
+  author: 'Dula Dev',
   emojis: ['🔊']
 })
 ```
@@ -362,7 +362,8 @@ await voip.call('94771234567', './clip.mp4', '720p') // video call
 ## 🧭 Documentation
 
 - [npm package page](https://www.npmjs.com/package/@duladev/baileys)
-- [DulaDev GitHub profile](https://github.com/PODDAe)
+- [GitHub Repository](https://github.com/duladev/baileys)
+- [Report Issues](https://github.com/duladev/baileys/issues)
 - [Upstream Baileys repository](https://github.com/WhiskeySockets/Baileys)
 
 > Baileys APIs can change between versions, so check compatibility before copying code written for a different major release.
@@ -370,10 +371,15 @@ await voip.call('94771234567', './clip.mp4', '720p') // video call
 ## 🛠️ Development
 
 ```bash
-git clone https://github.com/PODDAe/-duladev-baileys.git
-cd -duladev-baileys
+git clone https://github.com/duladev/baileys.git
+cd baileys
 npm install
-npm run
+
+# Run the library
+npm start
+
+# Run benchmark tests
+npm run benchmark
 ```
 
 ## 🔐 Responsible Use
@@ -388,7 +394,7 @@ npm run
 
 1. Fork the repository.
 2. Create a focused feature branch.
-3. Test your changes against the package's supported Node.js version.
+3. Test your changes against the package's supported Node.js version (`>=18.0.0`).
 4. Submit a pull request with a clear explanation of the change.
 
 Please preserve upstream notices and all existing contributor credits.
@@ -411,7 +417,7 @@ DulaDev Baileys would not exist without the work of the original project and the
 | **WhiskeySockets / Baileys** | Upstream Baileys project and its maintainers and contributors. |
 | **WPPConnect / wa-proto** | Protocol-related ecosystem work and contributions. |
 | **adiwajshing and other contributors** | Earlier Baileys ecosystem contributions and related open-source work. |
-| **DulaDev** | Modifications, packaging, maintenance, and project presentation in this distribution. |
+| **Dula Dev** | Modifications, packaging, maintenance, and project presentation in this distribution. |
 
 ### Original references
 
@@ -431,11 +437,11 @@ This repository's license is provided in the [`LICENSE`](LICENSE) file. Review t
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=110&section=footer&text=DulaDev&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=65&desc=Code.%20Create.%20Conquer.&descAlignY=85&descSize=14" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=110&section=footer&text=Dula%20Dev&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=65&desc=Code.%20Create.%20Conquer.&descAlignY=85&descSize=14" width="100%" />
 
 **Code. Create. Conquer.**
 
-Made with care by **DulaDev** and the open-source community.
+Made with care by **Dula Dev** and the open-source community.
 
 <sub>Not affiliated with WhatsApp or Meta.</sub>
 
